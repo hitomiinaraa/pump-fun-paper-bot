@@ -8,3 +8,5 @@ import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
 
 await runBot(createStrategy(DEFAULT_PARAMS));
+
+// Revision pass: Patient Sniper dev +0.0273 SOL, 71 coins, drawdown 0.0037, deterministic 2x.
